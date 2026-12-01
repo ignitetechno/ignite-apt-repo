@@ -1,0 +1,12 @@
+Package: ignite-panel
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Ignite Tech <admin@ignitetech.bd>
+Depends: python3, python3-venv, curl, git, ufw
+Filename: ./ignite-panel_1.0.0_amd64.deb
+Size: 9448
+MD5sum: 139f04202a435d725e0b8953e2f1619c
+SHA1: ce57e08db7f5cb59e1b7a6bd10c02f573292888e
+SHA256: 4c86f5b0d65cd9f4894a390b4f6e8bc0abd06ef9952d48a0835be0a391dc4719
+Description: Ignite Full-Stack Server Control Panel & Auto-Deploy Manager
+
