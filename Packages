@@ -22,3 +22,15 @@ SHA1: a2cfeb4ab91532e518068db6d3c9f769cc553468
 SHA256: 7fc239a2ca4543d8a4c7aa598911b5f526177cbce6228caa6e6d8fd3133cd664
 Description: Ignite Full-Stack Server Control Panel & Auto-Deploy Manager
 
+Package: ignite-panel
+Version: 1.0.2
+Architecture: amd64
+Maintainer: Ignite Tech <admin@ignitetech.bd>
+Depends: python3, python3-venv, curl, git, ufw
+Filename: ./ignite-panel_1.0.2_amd64.deb
+Size: 14422
+MD5sum: 3fc8c7d9c6207114753e064e097c934b
+SHA1: 51ca4ae42641d9a520f96a216c4d55dee95ea1ee
+SHA256: 4c37610113b843869c9a149965d3deda05548a39c65e6a201dcf3545849faa2d
+Description: Ignite Full-Stack Server Control Panel & Auto-Deploy Manager
+
